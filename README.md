@@ -29,7 +29,7 @@ The project workflow is divided into several rigorous data processing and machin
 * **Data Processing:** NumPy, Joblib
 
 ## 📂 Repository Contents
-* **`Hijaiyah_Recognition_SIFT_SVM.ipynb`**: The main Jupyter Notebook/Google Colab file containing the complete end-to-end pipeline—from image augmentation, SIFT descriptor extraction, BoVW & SPM processing, to the final SVM classification and evaluation.
+* **`HijaiyahLettersRecognition.ipynb`**: The main Jupyter Notebook/Google Colab file containing the complete end-to-end pipeline—from image augmentation, SIFT descriptor extraction, BoVW & SPM processing, to the final SVM classification and evaluation.
 
 ## 📈 Evaluation Metrics
 The model was rigorously tested utilizing standardized metrics. *GridSearchCV* was configured to track:
